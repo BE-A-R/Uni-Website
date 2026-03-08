@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="This is my home page">
+    <meta name="author" content="Alex">
+    <title>Home Page</title>
+    <link rel="stylesheet" href="basestyle.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+    <header>
+        <!-- Navigation -->
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="demos.html">Demos</a>
+            <a href="qualifications.html">Qualifications</a>
+            <a href="interest.html">Interests</a>
+        </nav>
+    </header>
+    <main>
+        <img src="images/milk-cat-cat.bmp" alt="CAT image"> <!--milk-cat-cat image from tenor.com --->
+        <div id="about_me">
+            <h2>
+                About me
+            </h2>
+            <p>Hiya, my name is Alex! Welcome to my online CV! I am currently
+                a student at University of Staffordshire London and I am currently studying Cyber Security.
+                Tech has to be one of my biggest passions and hobbies and I
+                have pursued many different awards within this subject.
+            </p>
+        </div>
+
+        <div id="skills">
+            <h2>
+                My skills
+            </h2>
+            <p>So far in my first year of my course I have learnt many different benefitial skills.
+                These skills will continue to be improved throught the duration of my course, allowing me to excel in my
+                chosen field </p>
+            <h3> Transferable skills </h3>
+            <ul>
+                <li>Time management</li>
+                <li>Leadership</li>
+                <li>Project management</li>
+                <li>Resillience</li>
+            </ul>
+            <h3>
+                Computer Science skills
+            </h3>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Java Script</li>
+                <li>Python</li>
+                <li>Cisco Packet Tracer</li>
+            </ul>
+
+
+
+        </div>
+
+
+
+
+        <!-- Install Button with internal javascript -->
+        <button id="installBtn" style="display:block;">Install Portfolio App</button>
+
+        <script>
+            let deferredPrompt;
+
+            window.addEventListener("beforeinstallprompt", (e) => {
+
+                e.preventDefault();
+                deferredPrompt = e;
+
+                document.getElementById("installBtn").style.display = "block";
+
+            });
+
+            document.getElementById("installBtn").addEventListener("click", () => {
+
+                deferredPrompt.prompt();
+
+                deferredPrompt.userChoice.then(() => {
+
+                    document.getElementById("installBtn").style.display = "none";
+
+                });
+
+            });
+        </script>
+    </main>
+    <footer>
+        My name is Alex (ID 25017739) and I am studying a degree in Cybersecurity at University of Staffordshire. This
+        is for The Software Development Module Assignment 3.
+    </footer>
+</body>
+
+</html>

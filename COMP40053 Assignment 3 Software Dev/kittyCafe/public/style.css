@@ -1,0 +1,75 @@
+#myPage {
+    background-color: chartreuse;
+
+}
+
+#boxes {
+    border: .25rem yellow solid;
+}
+
+.box {
+    margin: 0;
+    padding: 0;
+    border: .25rem black solid;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#first {
+    background-color: rebeccapurple;
+    color: antiquewhite;
+    padding: 1rem;
+}
+
+#second {
+    background-color: #31b4fb;
+    margin: 1rem;
+    width: calc(100% - 2rem);
+}
+
+#third {
+    background-color:mediumslateblue
+}
+
+#fourth {
+    background-color: chocolate
+
+}
+
+#fifth {
+    background-color:cornflowerblue
+
+}
+
+#sixth {
+    background-color:yellow
+
+}
+
+body {
+    margin: 0;
+    font-family: -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu, sans-serif;
+    color: rgba(0, 0, 0, 0.87);
+}
+
+main {
+    padding: 1rem;
+    margin: 0;
+}
+
+h1 {
+    font-size: 1.8rem;
+}
+
+h2 {
+    padding: 0;
+    margin: 0;
+    background-color: rebeccapurple;
+    color: rgba(255, 255, 255, 0.87);
+    padding: .5rem;
+}
+
+h3 {
+    padding: 0;
+    margin: 0;
+}
